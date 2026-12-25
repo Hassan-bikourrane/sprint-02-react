@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Couleurs et polices du PDF : Tailwind les transforme en variables CSS */
+@theme {
+  --color-forest: #233d2d;
+  --color-lime: #65a30d;
+  --color-lime-dark: #4d7c0f;
+  --color-sky: #b9e8fa;
+  --color-paper: #f7f8f5;
+  --color-ink: #202820;
+  --color-soft: #5d695f;
+
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+  --font-mono: Consolas, monospace;
+}
