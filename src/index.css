@@ -1,6 +1,5 @@
 @import "tailwindcss";
 
-/* Couleurs et polices du PDF : Tailwind les transforme en variables CSS */
 @theme {
   --color-forest: #233d2d;
   --color-lime: #65a30d;

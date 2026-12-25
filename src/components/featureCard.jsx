@@ -6,7 +6,7 @@ export default function FeatureCard({ number, title, description }) {
           {number}
         </span>
         <span className="flex size-9 items-center justify-center rounded-[10px] border border-forest/10 bg-paper text-forest">
-          {/* Une petite icône différente selon le numéro de la carte */}
+          {}
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-[18px]">
             {number === "01" && <path d="M6 3h13v18H6a2 2 0 0 1 0-4h13M6 3a2 2 0 0 0-2 2v14" />}
             {number === "02" && <path d="m8 7-5 5 5 5M16 7l5 5-5 5" />}
